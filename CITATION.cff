@@ -5,6 +5,7 @@ type: dataset
 version: "2026.11"
 date-released: "2026-11-22"
 license: CC-BY-4.0
+doi: 10.5281/zenodo.24447432
 url: "https://transportli.com/ltl-freight/what-is-ltl-freight/"
 repository-code: "https://github.com/Transportlicom/us-ltl-freight-prices"
 authors:
