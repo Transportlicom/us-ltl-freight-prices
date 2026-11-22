@@ -1,0 +1,36 @@
+{
+ "title": "US LTL Freight Prices and Transit Times",
+ "upload_type": "dataset",
+ "description": "<p>LTL (less-than-truckload) freight quote statistics by weight and distance from real carrier quotes (Transportli). CC BY 4.0.</p><p>Aggregate tables with a <code>source_url</code> column on every row that points to the Transportli page explaining the numbers. These are quotes and posted prices, not booked prices. Canonical source and method: <a href=\"https://transportli.com/ltl-freight/what-is-ltl-freight/\">https://transportli.com/ltl-freight/what-is-ltl-freight/</a>. Also on Hugging Face: <a href=\"https://huggingface.co/datasets/Transportli/us-ltl-freight-prices\">Transportli/us-ltl-freight-prices</a>.</p>",
+ "creators": [
+  {
+   "name": "Transportli",
+   "affiliation": "Transportli LLC"
+  }
+ ],
+ "license": "cc-by-4.0",
+ "access_right": "open",
+ "keywords": [
+  "LTL",
+  "less-than-truckload",
+  "freight",
+  "prices",
+  "transit time",
+  "United States"
+ ],
+ "version": "2026.11",
+ "language": "eng",
+ "publication_date": "2026-11-22",
+ "related_identifiers": [
+  {
+   "identifier": "https://huggingface.co/datasets/Transportli/us-ltl-freight-prices",
+   "relation": "isAlternateIdentifier",
+   "scheme": "url"
+  },
+  {
+   "identifier": "https://transportli.com/ltl-freight/what-is-ltl-freight/",
+   "relation": "isDocumentedBy",
+   "scheme": "url"
+  }
+ ]
+}

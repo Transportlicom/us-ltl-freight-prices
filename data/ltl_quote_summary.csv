@@ -1,0 +1,19 @@
+metric,value,unit,definition,snapshot,source_url
+lanes_n,298,count,LTL lanes with real quotes (from our LTL state pages),2026-11,https://transportli.com/blog/how-much-does-ltl-freight-cost/
+quotes_n,1487,count,Carrier quotes across those lanes (median 5 per lane),2026-11,https://transportli.com/blog/how-much-does-ltl-freight-cost/
+carriers_n,40,count,Distinct carriers quoting (names are not published),2026-11,https://transportli.com/blog/how-much-does-ltl-freight-cost/
+cheapest_quote_median_usd,466,usd,Median of each lane's cheapest quote,2026-11,https://transportli.com/blog/how-much-does-ltl-freight-cost/
+cheapest_per_mile_median_usd,0.44,usd,Median cheapest quote per road mile (excludes Hawaii),2026-11,https://transportli.com/blog/how-much-does-ltl-freight-cost/
+cheapest_per_100lb_median_usd,124.77,usd,Median cheapest quote per 100 lb of shipment weight,2026-11,https://transportli.com/blog/how-much-does-ltl-freight-cost/
+shipment_weight_median_lb,350,lb,Median shipment weight among lanes with a weight,2026-11,https://transportli.com/blog/how-much-does-ltl-freight-cost/
+distance_median_miles,1120,miles,Median road distance (excludes Hawaii),2026-11,https://transportli.com/blog/how-much-does-ltl-freight-cost/
+median_quote_above_cheapest_pct,14.7,percent,Median of (middle quote / cheapest quote - 1) per lane,2026-11,https://transportli.com/blog/how-much-does-ltl-freight-cost/
+highest_quote_above_cheapest_pct,28.3,percent,Median of (highest quote / cheapest quote - 1) per lane,2026-11,https://transportli.com/blog/how-much-does-ltl-freight-cost/
+highest_vs_cheapest_median_gap_usd,129,usd,Median dollar gap between highest and cheapest quote,2026-11,https://transportli.com/blog/how-much-does-ltl-freight-cost/
+share_lanes_highest_ge_2x_cheapest_pct,3.7,percent,Share of lanes where the highest quote is at least twice the cheapest,2026-11,https://transportli.com/blog/how-much-does-ltl-freight-cost/
+share_lanes_highest_ge_50pct_above_pct,15.1,percent,Share of lanes where the highest quote is 50% or more above the cheapest,2026-11,https://transportli.com/blog/how-much-does-ltl-freight-cost/
+share_lanes_all_quotes_within_10pct,5.4,percent,Share of lanes where every quote is within 10% of the cheapest,2026-11,https://transportli.com/blog/how-much-does-ltl-freight-cost/
+share_lanes_cheapest_is_also_fastest_pct,42.2,percent,Share of lanes where the cheapest quote is also the fastest,2026-11,https://transportli.com/blog/how-much-does-ltl-freight-cost/
+median_extra_to_get_fastest_usd,73,usd,Where the cheapest is not the fastest: median extra price of the fastest quote,2026-11,https://transportli.com/blog/how-much-does-ltl-freight-cost/
+median_days_saved_by_fastest,1,days,Where the cheapest is not the fastest: median days saved,2026-11,https://transportli.com/blog/how-much-does-ltl-freight-cost/
+transit_days_median_all_quotes,4,days,Median transit days across all quotes,2026-11,https://transportli.com/blog/how-much-does-ltl-freight-cost/

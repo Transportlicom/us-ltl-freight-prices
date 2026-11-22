@@ -1,0 +1,7 @@
+shipment_weight_band,lanes_n,cheapest_quote_median_usd,cheapest_per_100lb_median_usd,cheapest_per_mile_median_usd,distance_median_miles,snapshot,source_url
+Under 150 lb,60,440,704.34,0.46,950,2026-11,https://transportli.com/ltl-freight/what-is-ltl-freight/
+150 to 299 lb,54,412,190.38,0.29,1402,2026-11,https://transportli.com/ltl-freight/what-is-ltl-freight/
+300 to 599 lb,73,395,98.63,0.42,1041,2026-11,https://transportli.com/ltl-freight/what-is-ltl-freight/
+600 to 999 lb,37,556,81.77,0.63,1003,2026-11,https://transportli.com/ltl-freight/what-is-ltl-freight/
+"1,000 to 1,999 lb",28,549,41.67,0.53,1470,2026-11,https://transportli.com/ltl-freight/what-is-ltl-freight/
+"2,000 lb or more",24,835,28.2,1.05,836,2026-11,https://transportli.com/ltl-freight/what-is-ltl-freight/

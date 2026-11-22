@@ -1,0 +1,7 @@
+distance_band,lanes_n,cheapest_quote_median_usd,cheapest_per_mile_median_usd,shipment_weight_median_lb,transit_days_median,transit_days_p25,transit_days_p75,fastest_option_days_median,cheapest_option_days_median,snapshot,source_url
+Under 300 miles,29,379,2.35,475,1.0,1,2,1,1.0,2026-11,https://transportli.com/ltl-freight/what-is-ltl-freight/
+300 to 599 miles,44,384,0.82,425,2,1,2,1.0,2.0,2026-11,https://transportli.com/ltl-freight/what-is-ltl-freight/
+600 to 999 miles,57,429,0.5,345,3,2,3,2,3.0,2026-11,https://transportli.com/ltl-freight/what-is-ltl-freight/
+"1,000 to 1,499 miles",60,499,0.42,306,4.0,3,4,3.0,4.0,2026-11,https://transportli.com/ltl-freight/what-is-ltl-freight/
+"1,500 to 1,999 miles",40,545,0.33,530,5,4,5,4.0,5.0,2026-11,https://transportli.com/ltl-freight/what-is-ltl-freight/
+"2,000 miles or more",62,579,0.21,300,5.0,5,7,4.0,5.0,2026-11,https://transportli.com/ltl-freight/what-is-ltl-freight/
