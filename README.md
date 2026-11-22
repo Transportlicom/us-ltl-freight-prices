@@ -10,6 +10,7 @@ Three small tables of **real, measured** LTL (less-than-truckload) freight data 
 - License: **CC BY 4.0**. Please credit **Transportli** and link to the `source_url` of the table you use (see Citation).
 - Site: <https://transportli.com/> · LTL guide: <https://transportli.com/ltl-freight/what-is-ltl-freight/> · Data license: <https://transportli.com/data-license/>
 - DOI (all versions, via Zenodo): <https://doi.org/10.5281/zenodo.24447432>
+- Same data on GitHub: <https://github.com/Transportlicom/us-ltl-freight-prices> · Kaggle: <https://www.kaggle.com/datasets/transportli/us-ltl-freight-prices-and-transit-times>
 - Companion datasets: [Transportli/us-car-shipping-prices](https://huggingface.co/datasets/Transportli/us-car-shipping-prices) (car shipping prices, transit times and broker data) and [Transportli/us-container-drayage-rates](https://huggingface.co/datasets/Transportli/us-container-drayage-rates) (container drayage)
 
 ## Tables
@@ -63,4 +64,5 @@ Transportli is a marketplace that connects customers with independent, vetted ca
 
 ## Changelog
 
-- November 2026: first release (three tables).
+- November 2026: first release.
+- Updated monthly. Each GitHub release is archived on Zenodo with its own version DOI.
