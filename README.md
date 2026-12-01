@@ -6,7 +6,7 @@
 
 Three small tables of **real, measured** LTL (less-than-truckload) freight data from [Transportli](https://transportli.com/), a US marketplace that matches shipments with vetted carriers. The figures are aggregates of real carrier quotes on 298 US lanes (1,487 quotes), not model estimates. Every row carries a `source_url` that points to the Transportli page that explains the numbers.
 
-- Snapshot: **November 2026**
+- Snapshot: **December 2026**
 - License: **CC BY 4.0**. Please credit **Transportli** and link to the `source_url` of the table you use (see Citation).
 - Site: <https://transportli.com/> · LTL guide: <https://transportli.com/ltl-freight/what-is-ltl-freight/> · Data license: <https://transportli.com/data-license/>
 - DOI (all versions, via Zenodo): <https://doi.org/10.5281/zenodo.24447432>
@@ -45,16 +45,16 @@ The source is the set of 298 lanes with real LTL carrier quotes on our LTL state
 
 ## Citation
 
-> Transportli, *US LTL Freight Prices and Transit Times*, November 2026. <https://transportli.com/ltl-freight/what-is-ltl-freight/> DOI: <https://doi.org/10.5281/zenodo.24447432>.
+> Transportli, *US LTL Freight Prices and Transit Times*, December 2026. <https://transportli.com/ltl-freight/what-is-ltl-freight/> DOI: <https://doi.org/10.5281/zenodo.24447432>.
 
 ```bibtex
-@misc{transportli_ltl_freight_data_2026_11,
+@misc{transportli_ltl_freight_data_2026_12,
   title  = {US LTL Freight Prices and Transit Times},
   author = {Transportli},
   year   = {2026},
   url    = {https://transportli.com/ltl-freight/what-is-ltl-freight/},
   doi    = {10.5281/zenodo.24447432},
-  note   = {Snapshot November 2026. Hugging Face dataset Transportli/us-ltl-freight-prices}
+  note   = {Snapshot December 2026. Hugging Face dataset Transportli/us-ltl-freight-prices}
 }
 ```
 
